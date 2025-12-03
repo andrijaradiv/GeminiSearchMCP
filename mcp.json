@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "gemini-mcp": {
+      "type": "stdio",
+      "command": "python3",
+      "args": ["/Users/you/dev/gemini_mcp.py"],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "/Users/you/service-account.json"
+      }
+    }
+  }
+}
